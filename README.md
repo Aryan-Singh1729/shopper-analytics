@@ -4,6 +4,14 @@ A local retail analytics prototype with live person detection, entrance footfall
 tracking, and checkout queue monitoring. An EMEET camera connected to an Arduino
 UNO Q supplies video; the laptop runs person detection and serves the dashboards.
 
+
+
+https://github.com/user-attachments/assets/33758327-49a9-4f24-a275-5f5056f43f40
+
+
+
+
+
 ## Dashboards
 
 - **Store footfall — `http://localhost:8081`**: live camera feed with person boxes,
